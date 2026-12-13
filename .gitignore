@@ -1,0 +1,4 @@
+.outl/
+ops/
+*.outl
+.DS_Store
