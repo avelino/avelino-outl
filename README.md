@@ -32,7 +32,7 @@ outl keeps pages as flat files in `pages/`. A namespace lives in the page title,
 
 **`templates/interview`** is for an interview with a candidate. It stamps the question script, with context at the top and the contact at the end. Most questions are `TODO` items, so I can tick them off during the interview.
 
-One thing to know: the `TODO` questions inside `templates/interview` show up in the open tasks list of `Tasks`, because that query reads blocks from every page, templates included.
+One thing to know: `templates/interview` has a `template::` property, so outl leaves its `TODO` questions out of queries, including the Open list on `Tasks`. Add `templates: include` to a query fence to bring template pages back. Builds from before outlmd/outl#721 still list those placeholders.
 
 ## Pages
 
