@@ -1,0 +1,37 @@
+template:: entrevista
+title:: templates/entrevista
+
+- #entrevista | {{time}}
+  - Contexto
+    - LinkedIn, vaga ou time, e o que já se sabe do perfil
+  - TODO comenta sobre seu **histórico profissional**?
+  - TODO qual **entrega para negócio** vc se orgulhou
+    - TODO qual deu maior **impacto financeiro**?
+  - TODO qual stack você gosta de usar?
+  - TODO como está seus conhecimento de infra?
+  - TODO como está seu ambiente de trabalho usando AI?
+  - **qual seu momento profissional**
+    - TODO o que está buscando de posição?
+    - TODO o que curte fazer profissionalmente?
+    - TODO onde vc quer chegar profissionalmente?
+    - TODO o que está buscando em uma empresa?
+    - TODO como acha que a empresa consegue te ajudar?
+  - TODO **momento da empresa**
+    - falar do time **...pensar no time...**
+    - KPI's de negócio
+    - **poder de se multiplicar:** compartilhar conhecimento e gosta de estar próximo de negócio
+  - TODO o que busco para essa vaga?
+    - pessoa **experiente em engenharia** de software
+    - com perfil de **liderança técnica** - referencia no escopo do time
+    - pessoa com **sangue no olho de aprender e estudar**
+    - não quero pessoa que quer pegar **card**, que entregue resultado
+  - TODO como é nosso processo seletivo?
+    - teste tecnico
+    - entrevista com time
+    - entrevista de cultura
+    - proposta
+  - TODO trabalhar presencial é tranquilo?
+  - pretensão salarial?
+  - TODO dúvidas sobre a empresa?
+  - TODO próximos passos de entrevista
+  - **contato:**
