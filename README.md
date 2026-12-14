@@ -1,6 +1,6 @@
 # avelino-outl
 
-This is my [outl](https://outl.app) workspace as a template. It has the structure and the templates I actually use, and no example content. The pages are the namespace indexes, the `Tarefas` page and two templates.
+This is my [outl](https://outl.app) workspace as a template. It has the structure and the templates I actually use, and no example content. The pages are the namespace indexes, the `Tasks` page and two templates.
 
 The idea of publishing a personal workspace as a template comes from [kepano/kepano-obsidian](https://github.com/kepano/kepano-obsidian). The names and the structure here are from outl.
 
@@ -30,13 +30,13 @@ outl keeps pages as flat files in `pages/`. A namespace lives in the page title,
 
 **`templates/1on1`** is for a 1:1. It stamps `#1on1 | HH:MM` with four parts: what was left from the last 1:1, the suggested agenda, a `---` divider, and the notes of the conversation. I use it before each 1:1.
 
-**`templates/entrevista`** is for an interview with a candidate. It stamps the question script, with context at the top and the contact at the end. Most questions are `TODO` items, so I can tick them off during the interview.
+**`templates/interview`** is for an interview with a candidate. It stamps the question script, with context at the top and the contact at the end. Most questions are `TODO` items, so I can tick them off during the interview.
 
-One thing to know: the `TODO` questions inside `templates/entrevista` show up in the open tasks list of `Tarefas`, because that query reads blocks from every page, templates included.
+One thing to know: the `TODO` questions inside `templates/interview` show up in the open tasks list of `Tasks`, because that query reads blocks from every page, templates included.
 
 ## Pages
 
-**`Tarefas`** is pinned to the sidebar. It has three live queries: open tasks, follow-ups tagged `#fup`, and tasks in progress.
+**`Tasks`** is pinned to the sidebar. It has three live queries: open tasks, follow-ups tagged `#fup`, and tasks in progress.
 
 **Namespace indexes.** `book`, `training`, `highlights`, `talk`, `wine` and `avelino.run` are the entry pages of their namespaces. A page titled `book/...` shows up under Nested pages of `book`, with no link to write by hand. The index pages start empty on purpose.
 

@@ -1,0 +1,37 @@
+template:: interview
+title:: templates/interview
+
+- #interview | {{time}}
+  - Context
+    - LinkedIn, role or team, and what is already known about the profile
+  - TODO tell me about your **professional background**?
+  - TODO which **business delivery** are you proud of
+    - TODO which one had the biggest **financial impact**?
+  - TODO which stack do you like to use?
+  - TODO how is your infra knowledge?
+  - TODO how is your work environment using AI?
+  - **what is your professional moment**
+    - TODO what position are you looking for?
+    - TODO what do you enjoy doing professionally?
+    - TODO where do you want to get professionally?
+    - TODO what are you looking for in a company?
+    - TODO how do you think the company can help you?
+  - TODO **company moment**
+    - talk about the team **...think about the team...**
+    - business KPIs
+    - **ability to multiply:** sharing knowledge and liking to be close to the business
+  - TODO what am I looking for in this role?
+    - someone **experienced in software engineering**
+    - with a **technical leadership** profile - reference within the team's scope
+    - someone with the **drive to learn and study**
+    - I don't want someone who wants to pick up a **card**, I want someone who delivers results
+  - TODO what is our hiring process?
+    - technical test
+    - interview with the team
+    - culture interview
+    - offer
+  - TODO is working on-site fine?
+  - salary expectation?
+  - TODO questions about the company?
+  - TODO next interview steps
+  - **contact:**

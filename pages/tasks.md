@@ -1,7 +1,7 @@
 pinned:: true
-title:: Tarefas
+title:: Tasks
 
-- Abertas
+- Open
   - ```query
     status: todo
     sort: page, status
@@ -13,7 +13,7 @@ title:: Tarefas
     tag: fup
     sort: page
     ```
-- Em andamento
+- In progress
   - ```query
     status: doing
     sort: page

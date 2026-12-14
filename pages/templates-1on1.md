@@ -2,7 +2,7 @@ template:: 1on1
 title:: templates/1on1
 
 - #1on1 | {{time}}
-  - Do último 1on1
-  - Pauta sugerida
+  - From the last 1:1
+  - Suggested agenda
   - ---
-  - Ata
+  - Notes
